@@ -8,10 +8,10 @@
     bebida:      { src: 'assets/placeholders/bebida.svg',      width: 400, height: 400 },
   };
   const ING = {
-    lechuga: { src: 'assets/ing/lechuga.webp', w: 600, h: 428 },
-    carne:   { src: 'assets/ing/carne.webp',   w: 600, h: 294 },
-    queso:   { src: 'assets/ing/queso.webp',   w: 600, h: 268 },
-    tomate:  { src: 'assets/ing/tomate.webp',  w: 600, h: 279 },
+    lechuga: { src: 'assets/ingredientes/lechuga.webp', w: 600, h: 428 },
+    carne:   { src: 'assets/ingredientes/carne.webp',   w: 600, h: 294 },
+    queso:   { src: 'assets/ingredientes/queso.webp',   w: 600, h: 268 },
+    tomate:  { src: 'assets/ingredientes/tomate.webp',  w: 600, h: 279 },
     'p-tomate':   { src: 'assets/placeholders/ing-tomate.svg',   w: 120, h: 120 },
     'p-jalapeno': { src: 'assets/placeholders/ing-jalapeno.svg', w: 120, h: 120 },
     'p-tocineta': { src: 'assets/placeholders/ing-tocineta.svg', w: 120, h: 120 },

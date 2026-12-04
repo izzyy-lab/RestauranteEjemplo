@@ -1,0 +1,21 @@
+# Configuración local de Claude (agentes, permisos)
+.claude
+
+# Documentación de trabajo: capturas de Figma, comparaciones, plan (~21 MB)
+/docs
+
+# Material fuente pesado: fotos originales y recortes PNG (~13 MB). La web usa los WebP de assets/
+/originales
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# Sistema y editores
+Thumbs.db
+desktop.ini
+.DS_Store
+.vscode/
+*.log
