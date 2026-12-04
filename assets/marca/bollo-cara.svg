@@ -1,0 +1,12 @@
+<svg width="120" height="120" viewBox="0 0 120 120" fill="none" xmlns="http://www.w3.org/2000/svg">
+<path d="M30 70C24 44 40 24 60 24C80 24 98 40 98 70H30Z" stroke-width="4" stroke-linejoin="round" stroke="currentColor"/>
+<path d="M26 37.9999C30 21.9999 50 11.9999 68 15.9999C78 17.9999 86 23.9999 90 31.9999L26 37.9999Z" fill="#C8401F" stroke-width="4" stroke-linejoin="round" stroke="currentColor"/>
+<path d="M88 31L110 27C113 31 110 36 104 37L92 38" fill="#C8401F" stroke-width="4" stroke-linejoin="round" stroke="currentColor"/>
+<path d="M50 56.5C52.4853 56.5 54.5 54.4853 54.5 52C54.5 49.5147 52.4853 47.5 50 47.5C47.5147 47.5 45.5 49.5147 45.5 52C45.5 54.4853 47.5147 56.5 50 56.5Z" fill="currentColor"/>
+<path d="M74 56.5C76.4853 56.5 78.5 54.4853 78.5 52C78.5 49.5147 76.4853 47.5 74 47.5C71.5147 47.5 69.5 49.5147 69.5 52C69.5 54.4853 71.5147 56.5 74 56.5Z" fill="currentColor"/>
+<path d="M50 60C58 66.6667 66.6667 66 76 58" stroke-width="4" stroke-linecap="round" stroke="currentColor"/>
+<path d="M22 78C27.3333 74 32.6667 74 38 78C43.3333 82 48.6667 82 54 78C59.3333 74 64.6667 74 70 78C75.3333 82 80.6667 82 86 78C91.3333 74 96.6667 74 102 78" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" stroke="currentColor"/>
+<path d="M22 86H102" stroke-width="4" stroke-linecap="round" stroke="currentColor"/>
+<path d="M26 94H98C98 104 92 108 84 108H40C32 108 26 104 26 94Z" stroke-width="4" stroke-linejoin="round" stroke="currentColor"/>
+<path d="M40 44L44 42M82 46L86 48" stroke-width="3" stroke-linecap="round" stroke="currentColor"/>
+</svg>
